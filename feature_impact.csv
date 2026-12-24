@@ -1,0 +1,7 @@
+"Feature_Set","Accuracy"
+"Four body measurements",0.98019801980198
+"Bill measurements only",0.98019801980198
+"Flipper and body mass only",0.762376237623762
+"Four measurements + sex",0.98019801980198
+"Four measurements + engineered features",0.99009900990099
+"Four measurements + island (diagnostic only)",0.97029702970297

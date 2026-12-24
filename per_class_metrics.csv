@@ -1,0 +1,13 @@
+"Model","Species","Precision","Recall","F1_Score"
+"Naive Bayes","Adelie",1,0.978260869565217,0.989010989010989
+"Naive Bayes","Chinstrap",0.954545454545455,1,0.976744186046512
+"Naive Bayes","Gentoo",1,1,1
+"Decision Tree","Adelie",1,0.978260869565217,0.989010989010989
+"Decision Tree","Chinstrap",0.954545454545455,1,0.976744186046512
+"Decision Tree","Gentoo",1,1,1
+"SVM","Adelie",1,1,1
+"SVM","Chinstrap",1,1,1
+"SVM","Gentoo",1,1,1
+"Random Forest","Adelie",1,0.978260869565217,0.989010989010989
+"Random Forest","Chinstrap",0.954545454545455,1,0.976744186046512
+"Random Forest","Gentoo",1,1,1
